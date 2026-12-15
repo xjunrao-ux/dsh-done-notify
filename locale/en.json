@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Done Notifier",
+    "description": "Sends a Windows system toast notification when a DeepSeek Harness conversation finishes, with the session title and a reply preview."
+  }
+}

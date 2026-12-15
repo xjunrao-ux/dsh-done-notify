@@ -1,0 +1,40 @@
+{
+  "name": "@local/dsh-done-notify",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Send a Windows system notification when a DeepSeek Harness conversation finishes.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xjunrao-ux/dsh-done-notify.git"
+  },
+  "homepage": "https://github.com/xjunrao-ux/dsh-done-notify#readme",
+  "bugs": {
+    "url": "https://github.com/xjunrao-ux/dsh-done-notify/issues"
+  },
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "index.js",
+    "lib/",
+    "locale/",
+    "cordis.patch.yml",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "icon": "./icon.svg",
+  "engines": {
+    "node": ">=20"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

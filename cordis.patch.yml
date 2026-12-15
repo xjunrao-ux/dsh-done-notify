@@ -1,0 +1,15 @@
+- insert:
+    - id: dsh-done-notify
+      name: '@local/dsh-done-notify'
+      config:
+        enabled: true
+        locale: zh
+        title: DeepSeek Harness
+        preview: true
+        previewLength: 80
+        includeSubagents: false
+        notifyOnError: true
+        notifyOnAbort: false
+        sound: true
+        appId: com.deepseek.dsh
+        debounceMs: 400

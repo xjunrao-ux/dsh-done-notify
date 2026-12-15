@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "对话完成通知",
+    "description": "DeepSeek Harness 对话/回合结束时发送 Windows 系统通知（Toast），显示会话标题与回复摘要。"
+  }
+}
