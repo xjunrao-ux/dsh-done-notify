@@ -2,6 +2,14 @@
 
 本项目遵循 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/) 风格，版本号遵循 [Semantic Versioning](https://semver.org/lang/zh-CN/)。
 
+## [Unreleased]
+
+### 文档
+
+- README 新增「最小权限设计」章节与徽章：纯 host-only、仅注入 `agents` + `sessions` 两个服务并监听 3 个宿主事件、零 npm 依赖、不联网、不读写用户文件、不落盘、无需管理员权限；唯一外部调用是系统自带 PowerShell 5.1 发送本地 Toast。
+- README 安装章节新增从 GitHub 源安装：`dsh plugin --profile desktop add github:xjunrao-ux/dsh-done-notify`，本地 bundle 安装保留为方式 B。
+- 补充 DSH 插件目录（awesome-dsh-plugin，`notify` 分类）收录信息；英文简介同步最小权限与安装说明。
+
 ## [1.0.0] - 2026-12-15
 
 首个公开版本。
